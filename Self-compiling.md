@@ -11,7 +11,7 @@ To compile this software required:
 
 ## How to Compile
 1. Install all packages required.
-2. Then, Press "Windows+R" or search "Run" in the task bar.
+2. Then, Press "Windows+R" or search "Run" in the taskbar.
 3. Then type `cmd` Or skip step 2 and search `Command prompt`
 4. And type `pyinstaller --onefile -w WebUrlInputBox.py`
 5. Then type `pyinstaller --onefile -w PyUpdater_Setup.py`
